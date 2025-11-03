@@ -1,0 +1,3531 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<program>
+  <header>
+    <applicationBuildName></applicationBuildName>
+    <applicationBuildNumber>0</applicationBuildNumber>
+    <applicationBuildType>release</applicationBuildType>
+    <applicationName>NewCatroid</applicationName>
+    <applicationVersion>2.0.6</applicationVersion>
+    <catrobatLanguageVersion>1.17</catrobatLanguageVersion>
+    <customResolution>false</customResolution>
+    <dateTimeUpload></dateTimeUpload>
+    <description>Asteroids - игра в которой надо сбивать астероиды играя за космический корабль, вам предстоит следил за показателями патронов и топлива, а так же сбивайте астероиды чтобы получать счет!
+В скором времени выйдет новая версия в которой будут глобальные изменения!</description>
+    <deviceName>TECNO KM4k</deviceName>
+    <gitRemoteUrl></gitRemoteUrl>
+    <isCastProject>false</isCastProject>
+    <landscapeMode>false</landscapeMode>
+    <listeningLanguageTag></listeningLanguageTag>
+    <mediaLicense></mediaLicense>
+    <notesAndCredits>Nirikon</notesAndCredits>
+    <physicsHeightArea>2.0</physicsHeightArea>
+    <physicsWidthArea>3.0</physicsWidthArea>
+    <platform>Android</platform>
+    <platformVersion>35</platformVersion>
+    <programLicense></programLicense>
+    <programName>Asteroids 1.1</programName>
+    <remixOf></remixOf>
+    <scenesEnabled>true</scenesEnabled>
+    <screenHeight>1440</screenHeight>
+    <screenMode>STRETCH</screenMode>
+    <screenWidth>720</screenWidth>
+    <tags></tags>
+    <url></url>
+    <userHandle></userHandle>
+  </header>
+  <settings/>
+  <scenes>
+    <scene sceneId="1b88f015-636b-4825-9f2c-6ec3d572f8ba">
+      <name>Загрузка</name>
+      <objectList>
+        <object type="Sprite" spriteId="b5e38627-8919-4837-a6c8-81e3b85b2d91" name="Фон">
+          <lookList>
+            <look fileName="Фон.png" lookId="1663323e-ba6a-4387-ab2d-b29f8eea5a90" name="Фон">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="WaitBrick">
+                  <brickId>22a81b0a-f2b0-4250-9e8b-1f1375bbb1e2</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>6</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="SceneStartBrick">
+                  <brickId>5a314110-adba-4448-b17a-4047e7f313cf</brickId>
+                  <commentedOut>false</commentedOut>
+                  <sceneToStart>Меню</sceneToStart>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>04ec6815-ac81-4325-8612-236af79ee9d1</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="eb773acf-3643-4b9b-b4d7-1474699016ee" name="Надпись">
+          <lookList>
+            <look fileName="3027.png" lookId="704c88e1-7896-4e81-bfed-c4d99514471a" name="Надпись">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>b1678ef1-e404-4b42-b4c9-fc7c6bd3874c</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="SetSizeToBrick">
+                  <brickId>91120273-a336-4994-ad60-f0903e2f95ea</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>50</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="HideBrick">
+                  <brickId>1d34a91c-8b17-419b-a335-ece46adc2bec</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>cfc9f522-28bd-4d09-badd-e1428bb6e65f</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>1</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="ShowBrick">
+                  <brickId>d2fb499c-88a2-4896-9778-d2b5ca0aff49</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>11e7cb5d-e3d9-481f-b713-3d76adceeb68</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>1</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="HideBrick">
+                  <brickId>223b7f76-7804-44ad-afcd-205bcce8b115</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>358fd93b-f0b4-47d1-8c94-05805eb75712</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="00bd3e30-a5b2-4063-99ca-092ed57caaf8" name="Поп">
+          <lookList>
+            <look fileName="2998.png" lookId="02c75f3f-9a25-47fb-85e2-cd81cd89fd04" name="Поп">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="HideBrick">
+                  <brickId>51effd37-6c53-4959-8681-1b13624b7a33</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="SetSizeToBrick">
+                  <brickId>bef6a07f-2897-463a-8261-36fc5234278b</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>55</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="PlaceAtBrick">
+                  <brickId>2d525465-8d5c-48d0-893f-bc8360f06291</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>f95e03a1-2d3e-46c6-b81b-a2bdf43ce957</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>2</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="ShowBrick">
+                  <brickId>558dd6c7-9fdf-4dd7-829b-d717e942e78d</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>44f03466-9305-42e5-a744-79b002daf420</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>2</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="HideBrick">
+                  <brickId>6dfe588e-d778-46d9-8bcd-93f6d5feaf64</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>bb9022f2-c474-447a-a9b9-c85d3e1d15e1</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="3f3f36a9-94cd-4a69-827c-141e2c5a3f4f" name="Иконка">
+          <lookList>
+            <look fileName="3060.png" lookId="dd80eda7-657b-48f7-a04e-0ed313d6eb40" name="3060">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="HideBrick">
+                  <brickId>aa3129d5-0312-40da-bee4-900833aba974</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="PlaceAtBrick">
+                  <brickId>a70158f0-85b8-4cb4-8238-11834e212ef6</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="SetSizeToBrick">
+                  <brickId>a8e9d120-9ab7-41f3-8796-5f8e401a9ea3</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>130</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>a8b79247-09a7-4b40-848a-988785bc1011</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>4</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="ShowBrick">
+                  <brickId>b0487f43-3ddb-42ad-9a82-26a64478f386</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>194502a4-5dda-4cbb-b75b-ecbace681737</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>2</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="HideBrick">
+                  <brickId>92082a71-3b97-432d-9ac1-36f548205aba</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>590f3322-2f2b-4b4d-8041-6d435ceb2cde</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="182a8b19-2338-473e-941c-7591511329c7" name="Анти баг">
+          <lookList>
+            <look fileName="Мой актер или объект.png" lookId="75c31e6a-5eb9-4333-950c-b24b161683e7" name="Анти баг">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>6bad91a5-694f-46c8-a055-29a6a31863ce</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>75c905fc-2f29-4c33-ac52-c8d646014879</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>1.0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="HideBrick">
+                  <brickId>19c271d0-9fa2-4945-bdb9-6a77839d3e7a</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>b0fcceff-9b3d-44bd-9ccc-1b56e2e01b03</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+      </objectList>
+    </scene>
+    <scene sceneId="6108afcc-ec4d-4ccb-9938-25020eb021e8">
+      <name>Меню</name>
+      <objectList>
+        <object type="Sprite" spriteId="da48fa10-8c58-4d65-a133-4282dca80351" name="Фон">
+          <lookList>
+            <look fileName="2540.jpg" lookId="f154ba1c-6689-42f3-8844-23bbc071fdb5" name="2540">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetSizeToBrick">
+                  <brickId>118708fe-e175-418f-a36f-5db569ae2306</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>65</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>25c2d7ec-73d2-4bc3-a56a-6e41da91c435</scriptId>
+            </script>
+            <script type="BroadcastScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ShowToastBlock">
+                  <brickId>6742c929-5e38-4ca8-9e8d-645222978a73</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TOAST">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>В разработке...</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="SpeakBrick">
+                  <brickId>c778d7d0-7e55-4887-a64d-bd06ad80f1e0</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SPEAK">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>Привет!</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>ade8ecb5-9292-486c-bf27-fbc1a1672842</scriptId>
+              <receivedMessage>В разработке</receivedMessage>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="7d229d22-a431-46bb-bd1f-e400593e55cb" name="Достижения">
+          <lookList>
+            <look fileName="Кнопка_#2.png" lookId="3931eb49-a387-4cdb-a323-16a6f47bff93" name="Кнопка">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>2f3ebddd-71bc-4ce2-9223-bc8219912f8c</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>400</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>b1fba6e8-4738-48eb-979f-92c41801f215</scriptId>
+            </script>
+            <script type="WhenScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SceneStartBrick">
+                  <brickId>2a72b740-dd04-49bd-b6bf-380caf719ef8</brickId>
+                  <commentedOut>true</commentedOut>
+                  <sceneToStart>Достижения</sceneToStart>
+                </brick>
+                <brick type="BroadcastBrick">
+                  <brickId>d6e04d65-6701-440f-82d3-1ee2e2795bbb</brickId>
+                  <commentedOut>false</commentedOut>
+                  <broadcastMessage>В разработке</broadcastMessage>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>dff1c9b6-517b-4e81-8584-3bebfa10ce13</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="d3c0bc11-22d1-483b-b503-5c602f315aa7" name="Скины">
+          <lookList>
+            <look fileName="Кнопка_#1.png" lookId="a8a3691e-87e1-4e0a-bde2-1ba35b2d0ef6" name="Кнопка">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>9f8e7e88-4266-4238-90c6-987a706362ea</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>200</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>4b20210d-921d-4b58-bb78-9ce09859aae9</scriptId>
+            </script>
+            <script type="WhenScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SceneStartBrick">
+                  <brickId>4d859c00-95ee-40bc-ada3-a221b2314eb9</brickId>
+                  <commentedOut>false</commentedOut>
+                  <sceneToStart>Скины</sceneToStart>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>04748aa6-4fdd-4413-aee3-2ec2b4ec95a4</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="f0bee251-b710-45e8-a8f6-42a189d4a85e" name="Играть">
+          <lookList>
+            <look fileName="Кнопка.png" lookId="b8710cf8-36f6-41d8-aac4-235f739b16dc" name="Кнопка">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>f5fb9c99-056a-4c8a-9ba1-0fe0e28c8deb</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>8637cee6-fafb-47f1-9751-86ccc8a40d79</scriptId>
+            </script>
+            <script type="WhenScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SceneStartBrick">
+                  <brickId>090f60d4-5a6e-47c2-bc6d-e54a61590cc1</brickId>
+                  <commentedOut>false</commentedOut>
+                  <sceneToStart>Корабль альфа</sceneToStart>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>03c31801-3f2d-49e9-a68b-d0ec2ec42bbe</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="ab7305a8-e7a5-44e3-9e3c-4b77e5f934d4" name="Выход">
+          <lookList>
+            <look fileName="Кнопка_#0.png" lookId="3b9807d8-e4df-48f0-a263-aa85559422b0" name="Кнопка">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>715c1217-592c-4546-aef6-0665558eea6b</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>200</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>41ab9d09-23e5-46fb-9ee1-035d313ff119</scriptId>
+            </script>
+            <script type="WhenScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ExitStageBrick">
+                  <brickId>5ecba185-1342-400d-a04c-0f18bed03fe1</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>d6b398b8-d290-4d44-805d-0ab8896ce084</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+      </objectList>
+    </scene>
+    <scene sceneId="33bdd84f-e3a4-44c8-9430-754eee061c4c">
+      <name>Скины</name>
+      <objectList>
+        <object type="Sprite" spriteId="b59fe916-5c47-43d6-a1b5-85c2741d2dfa" name="Фон">
+          <lookList>
+            <look fileName="2540.jpg" lookId="59bbcbca-faf5-4e39-bd00-8617d01e77dc" name="2540">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetSizeToBrick">
+                  <brickId>0dbf08f7-9ad6-463e-9092-94334cf74f96</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>65</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>3a69442f-a931-4886-a8cc-7d3179a2dd84</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="50401fd6-6003-41ae-9131-d08aaf967c5f" name="Назад">
+          <lookList>
+            <look fileName="Кнопка.png" lookId="b431dc8b-5102-480b-89d2-22b56fab3c3e" name="Кнопка">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>ad46b93b-79b9-4fd8-8a95-3dde146cabdf</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>615</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>149</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>b0f01a10-db1f-4bcf-b1cb-32b42de92544</scriptId>
+            </script>
+            <script type="WhenScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SceneStartBrick">
+                  <brickId>e8bf3272-e47e-484a-b631-45e4952065dc</brickId>
+                  <commentedOut>false</commentedOut>
+                  <sceneToStart>Меню</sceneToStart>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>492fc830-2b2f-41a3-ba05-fcacaf990089</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="1180e4a9-4fd9-4a88-a2df-d52fa64b3d31" name="1 скин">
+          <lookList>
+            <look fileName="2539.png" lookId="2aaab2e1-6783-4033-b1b8-62fb6cad145e" name="Космолет">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>b8d5f253-906e-44c9-b975-a78d9efdf853</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>379</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>231</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="SetSizeToBrick">
+                  <brickId>705dcc2e-9cbe-4980-b256-aaa94fc2c7e1</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>25</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>0d1464c5-94fc-473f-b09a-e760db290643</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="03ee6b5a-d958-40b4-b078-7b10df6a8db6" name="2 скин">
+          <lookList>
+            <look fileName="2539_#0.png" lookId="93c04b62-4f8a-412e-aca4-cd7fabd14b7a" name="Космолет">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>c79db58d-0bae-469d-8f09-7dd445c88bba</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>379</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="SetSizeToBrick">
+                  <brickId>3eb7b9c6-54c0-4847-b32d-824e7a96f14a</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>25</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>b01e944e-617f-44e7-9fcb-540bb195038e</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="dca933b4-bba2-44c0-96b3-d0599e9cb386" name="скин 1">
+          <lookList>
+            <look fileName="Мой актер или объект.png" lookId="cfa0a39b-4c61-48ac-a633-c1a36bcbc663" name="не применен">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+            <look fileName="Мой актер или объект_#0.png" lookId="b56dfc1e-8014-4ac1-bb8a-ccd681a54372" name="применен">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>57825680-af20-4e27-9d69-db54a2cabb65</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>250</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>231</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="ForeverBrick">
+                  <brickId>6a45c300-4171-4ce6-aaf7-fa6c604eb326</brickId>
+                  <commentedOut>false</commentedOut>
+                  <loopBricks>
+                    <brick type="IfLogicBeginBrick">
+                      <brickId>c1e18e5e-c1d1-4434-80a0-50087370b154</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="IF_CONDITION">
+                          <additionalChildren/>
+                          <leftChild>
+                            <additionalChildren/>
+                            <type>USER_VARIABLE</type>
+                            <value>Скин</value>
+                          </leftChild>
+                          <rightChild>
+                            <additionalChildren/>
+                            <type>NUMBER</type>
+                            <value>0</value>
+                          </rightChild>
+                          <type>OPERATOR</type>
+                          <value>EQUAL</value>
+                        </formula>
+                      </formulaList>
+                      <elseBranchBricks>
+                        <brick type="SetLookBrick">
+                          <brickId>e3852d4f-60e5-4b06-b0e7-17327500dc27</brickId>
+                          <commentedOut>false</commentedOut>
+                          <look reference="../../../../../../../../../lookList/look"/>
+                        </brick>
+                      </elseBranchBricks>
+                      <ifBranchBricks>
+                        <brick type="SetLookBrick">
+                          <brickId>612ab589-b507-44f5-b49b-ba19405a0ea9</brickId>
+                          <commentedOut>false</commentedOut>
+                          <look reference="../../../../../../../../../lookList/look[2]"/>
+                        </brick>
+                      </ifBranchBricks>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>6be10ecb-af2f-4445-ba44-0655e13aebe8</scriptId>
+            </script>
+            <script type="WhenScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetVariableBrick">
+                  <brickId>db928bdf-7535-44ff-bcff-e802e66b4d71</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable type="UserVariable" serialization="custom">
+                    <userVariable>
+                      <default>
+                        <initialIndex>5</initialIndex>
+                        <deviceValueKey>413c26d8-f855-4ce1-bcf3-ec9a134a853b</deviceValueKey>
+                        <name>Скин</name>
+                      </default>
+                    </userVariable>
+                  </userVariable>
+                </brick>
+                <brick type="WriteVariableOnDeviceBrick">
+                  <brickId>9afd9a9c-db26-41bc-a993-215120567e86</brickId>
+                  <commentedOut>false</commentedOut>
+                  <userVariable reference="../../brick/userVariable"/>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>8594378c-747f-4092-a1e5-af68e03d3370</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="2b5ca7a4-d5d1-4bb8-a8d9-f910f4aa1514" name="скин 2">
+          <lookList>
+            <look fileName="Мой актер или объект_#1.png" lookId="85b83006-bd1d-4438-9e91-1c976408d22a" name="не применен">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+            <look fileName="Мой актер или объект_#2.png" lookId="0014a9dd-5b34-4a15-a7cf-a14186842a62" name="применен">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>161c425f-eed6-4458-ba6d-20190dfe5b84</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>250</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="ForeverBrick">
+                  <brickId>8005a032-9ed2-452c-99bc-eb04f3e43e2b</brickId>
+                  <commentedOut>false</commentedOut>
+                  <loopBricks>
+                    <brick type="IfLogicBeginBrick">
+                      <brickId>fe9e61d1-8c93-471e-8ffd-2adbe816c007</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="IF_CONDITION">
+                          <additionalChildren/>
+                          <leftChild>
+                            <additionalChildren/>
+                            <type>USER_VARIABLE</type>
+                            <value>Скин</value>
+                          </leftChild>
+                          <rightChild>
+                            <additionalChildren/>
+                            <type>NUMBER</type>
+                            <value>1</value>
+                          </rightChild>
+                          <type>OPERATOR</type>
+                          <value>EQUAL</value>
+                        </formula>
+                      </formulaList>
+                      <elseBranchBricks>
+                        <brick type="SetLookBrick">
+                          <brickId>0d026323-0c35-4f0a-9258-832d6544c2f8</brickId>
+                          <commentedOut>false</commentedOut>
+                          <look reference="../../../../../../../../../lookList/look"/>
+                        </brick>
+                      </elseBranchBricks>
+                      <ifBranchBricks>
+                        <brick type="SetLookBrick">
+                          <brickId>51f40bf3-4915-439d-b54d-c635258d1759</brickId>
+                          <commentedOut>false</commentedOut>
+                          <look reference="../../../../../../../../../lookList/look[2]"/>
+                        </brick>
+                      </ifBranchBricks>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>0357ad17-88de-4b4e-87f6-9ec7e6ff1057</scriptId>
+            </script>
+            <script type="WhenScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetVariableBrick">
+                  <brickId>a6edf12c-bb6d-4fb0-a882-ce174c7aa3a9</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>1</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable reference="../../../../../../object[5]/scriptList/script[2]/brickList/brick/userVariable"/>
+                </brick>
+                <brick type="WriteVariableOnDeviceBrick">
+                  <brickId>8841263a-127c-4f9a-831f-656ebf941f0f</brickId>
+                  <commentedOut>false</commentedOut>
+                  <userVariable reference="../../../../../../object[5]/scriptList/script[2]/brickList/brick/userVariable"/>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>3fa06849-e1e5-44ee-aa94-9c795b0a12fc</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+      </objectList>
+    </scene>
+    <scene sceneId="ad9496b5-64ec-4bfd-8bc2-02f56b679b7c">
+      <name>Корабль альфа</name>
+      <objectList>
+        <object type="Sprite" spriteId="4ff03451-c952-4e64-bc6f-80daf7ebf8eb" name="Фон">
+          <lookList>
+            <look fileName="2540.jpg" lookId="f4068b76-9f3b-49fa-a418-d3730301360c" name="2540">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetSizeToBrick">
+                  <brickId>a12b8bdf-497f-4b7c-aeb4-b326fc2e1980</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>65</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="ShowTextColorSizeAlignmentBrick">
+                  <brickId>40c5e70e-3fc1-4e49-91dc-37cdea8aeede</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>638</value>
+                    </formula>
+                    <formula category="COLOR">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>#00B4F1</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>120.0</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable type="UserVariable" serialization="custom">
+                    <userVariable>
+                      <default>
+                        <initialIndex>4</initialIndex>
+                        <deviceValueKey>46f725b5-b817-428c-a94b-4d8b87a53f95</deviceValueKey>
+                        <name>Счет:</name>
+                      </default>
+                    </userVariable>
+                  </userVariable>
+                  <alignmentSelection>1</alignmentSelection>
+                </brick>
+                <brick type="WriteVariableOnDeviceBrick">
+                  <brickId>099ec16c-e152-40d5-a214-b73e3db446e1</brickId>
+                  <commentedOut>false</commentedOut>
+                  <userVariable reference="../../brick[2]/userVariable"/>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>2d25df5d-44ab-4c40-adb3-ba14849e20bf</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="e4d95cb1-4825-4f6a-8d5a-7217d77b6e63" name="Влево">
+          <lookList>
+            <look fileName="Мой актер или объект.png" lookId="fa514b0e-b94a-460d-a972-8c43d28f0f85" name="Влево">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>f88d3fbb-914b-4253-96a2-c7ae2d25264c</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>475</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>180</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>95ff3031-e07d-46d9-9ee2-51f18fbe63b9</scriptId>
+            </script>
+            <script type="WhenScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="RepeatUntilBrick">
+                  <brickId>44968cb7-2733-4cc0-86f7-fa6700b20091</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="REPEAT_UNTIL_CONDITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>SENSOR</type>
+                        <value>COLLIDES_WITH_FINGER</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>LOGICAL_NOT</value>
+                    </formula>
+                  </formulaList>
+                  <loopBricks>
+                    <brick type="BroadcastBrick">
+                      <brickId>48381b57-1a03-4cec-82b3-86cbdcd8199b</brickId>
+                      <commentedOut>false</commentedOut>
+                      <broadcastMessage>влево</broadcastMessage>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>fd354a20-507f-48b7-b64c-5a421cacc47a</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="1439cdba-1f39-4bd9-ab93-9732b6e7ac10" name="Вправо">
+          <lookList>
+            <look fileName="Мой актер или объект_#0.png" lookId="80444ce7-49f5-4b27-9ad7-47ba878f3f29" name="Влево">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>d3b6f3f0-6ba7-44fe-96b6-153c1fbc0e8a</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>475</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>180</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>f8ef2239-42fc-4fcf-b958-7674d4ac9bba</scriptId>
+            </script>
+            <script type="WhenScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="RepeatUntilBrick">
+                  <brickId>4b528102-18e6-4e0f-8d5d-5fde1300e404</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="REPEAT_UNTIL_CONDITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>SENSOR</type>
+                        <value>COLLIDES_WITH_FINGER</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>LOGICAL_NOT</value>
+                    </formula>
+                  </formulaList>
+                  <loopBricks>
+                    <brick type="BroadcastBrick">
+                      <brickId>cc94bdb1-335b-4907-b6dd-0d2ef19771eb</brickId>
+                      <commentedOut>false</commentedOut>
+                      <broadcastMessage>вправо</broadcastMessage>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>ef78cd71-4172-4e7a-8523-e27504c5414a</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="c3922204-17f2-4b57-b50f-dafdc4cbdb16" name="Астероид">
+          <lookList>
+            <look fileName="2533.png" lookId="7d3207ed-1efc-4097-bdd0-dde408d6daed" name="Астероид 3">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+            <look fileName="2533_#0.png" lookId="947c6719-7288-4a87-ab89-4eca321fe1c1" name="Астероид 2">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+            <look fileName="2533_#1.png" lookId="38352ff4-ee94-4d89-aa63-8eaade2c8b05" name="Астероид 1">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetSizeToBrick">
+                  <brickId>53b1151c-990e-4dd2-9130-e915b9310bca</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>75</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="SetVariableBrick">
+                  <brickId>2e240426-6e71-4fb4-b446-6e58ad509aaf</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>4</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable type="UserVariable" serialization="custom">
+                    <userVariable>
+                      <default>
+                        <initialIndex>0</initialIndex>
+                        <deviceValueKey>baf254b3-064a-4ef8-873d-79bce9285ea5</deviceValueKey>
+                        <name>Хп астероида</name>
+                      </default>
+                    </userVariable>
+                  </userVariable>
+                </brick>
+                <brick type="HideBrick">
+                  <brickId>8c87165a-4e98-419e-94b1-1d8fa6e42407</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="ForeverBrick">
+                  <brickId>d75b5498-6ec0-4193-ae6a-291a6c7bb4ec</brickId>
+                  <commentedOut>false</commentedOut>
+                  <loopBricks>
+                    <brick type="CloneBrick">
+                      <brickId>851a0d06-04c8-4437-8a24-f6afcba5a606</brickId>
+                      <commentedOut>false</commentedOut>
+                    </brick>
+                    <brick type="WaitBrick">
+                      <brickId>52c560b8-7457-485b-a1f4-140b49a6f514</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="TIME_TO_WAIT_IN_SECONDS">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>7</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>7aa4609f-7f76-4925-9685-7211f91c342d</scriptId>
+            </script>
+            <script type="WhenClonedScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ShowBrick">
+                  <brickId>361624f3-51d9-4937-91b3-36d5d236e968</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="SetVariableBrick">
+                  <brickId>0e7b68a2-3cdc-4b82-9538-0d81d6953525</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>1</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>4</value>
+                      </rightChild>
+                      <type>FUNCTION</type>
+                      <value>RAND</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable type="UserVariable" serialization="custom">
+                    <userVariable>
+                      <default>
+                        <initialIndex>0</initialIndex>
+                        <deviceValueKey>4a74c547-d890-4490-8983-a2777b0f4b12</deviceValueKey>
+                        <name>Место спавна</name>
+                      </default>
+                    </userVariable>
+                  </userVariable>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>51ba2138-3bab-4bba-9faf-33ff615f6a53</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>1</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="PlaceAtBrick">
+                      <brickId>c98ceae9-8456-4edd-bd4d-7890e07b3c62</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <rightChild>
+                            <additionalChildren/>
+                            <type>NUMBER</type>
+                            <value>167</value>
+                          </rightChild>
+                          <type>OPERATOR</type>
+                          <value>MINUS</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                    <brick type="SetSizeToBrick">
+                      <brickId>f312c425-670c-44a1-9f46-4308fe04fa60</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="SIZE">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>79</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>24a9f4cc-81da-4cf3-b441-9e577f3c95d0</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>2</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="SetSizeToBrick">
+                      <brickId>c690c579-ef2b-4a62-9f29-ce81d19729f4</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="SIZE">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>45</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                    <brick type="PlaceAtBrick">
+                      <brickId>20d77efe-46ac-4ea6-b90b-a6f3dc185de9</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>f8e92908-ebb6-4687-990a-14a6f9b8d88e</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>3</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="SetSizeToBrick">
+                      <brickId>3c8d966e-33bc-433b-ac3d-e64e275b0a43</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="SIZE">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>65</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                    <brick type="PlaceAtBrick">
+                      <brickId>66cb365d-b732-480b-82b1-4ab6d9999347</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>150</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>0d0060e7-3d81-4db8-83e4-b2e8bebdc35d</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>4</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="SetSizeToBrick">
+                      <brickId>4abc743b-a850-407a-a415-b01e3909d0f5</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="SIZE">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>85</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                    <brick type="PlaceAtBrick">
+                      <brickId>f12d87bb-c1cb-4ceb-8e78-71395e6e52a8</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>250</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="SetVelocityBrick">
+                  <brickId>aa2096c7-9685-4949-96ea-f139181d126b</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="PHYSICS_VELOCITY_Y">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>100</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                    <formula category="PHYSICS_VELOCITY_X">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="RepeatBrick">
+                  <brickId>95523b23-6e13-4a3d-8d90-51a1ebbce35c</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIMES_TO_REPEAT">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>100</value>
+                    </formula>
+                  </formulaList>
+                  <loopBricks>
+                    <brick type="TurnLeftSpeedBrick">
+                      <brickId>f57897f4-11ec-4c85-9dcd-ec50bcc244af</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="PHYSICS_TURN_LEFT_SPEED">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>15</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                    <brick type="WaitBrick">
+                      <brickId>5ba4a653-eb5b-432a-9ed1-a4167b70aa54</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="TIME_TO_WAIT_IN_SECONDS">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0.1</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </loopBricks>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>a16cad9e-1f72-40e2-9fb2-3b92e5512d3f</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.5</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="DeleteThisCloneBrick">
+                  <brickId>377c86b7-5f1c-495f-960d-6d3be6181290</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>e1a86aba-5ad4-4107-9919-4c20e0185181</scriptId>
+            </script>
+            <script type="WhenConditionScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ChangeVariableBrick">
+                  <brickId>cf2901a6-5758-4c95-8962-46fc66a5f839</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE_CHANGE">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>1</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable reference="../../../../script/brickList/brick[2]/userVariable"/>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>a22ac4b8-ebd8-4888-a4e9-b23fe9c2ed4d</scriptId>
+              <formulaMap>
+                <formula category="IF_CONDITION">
+                  <additionalChildren/>
+                  <type>COLLISION_FORMULA</type>
+                  <value>Пуля</value>
+                </formula>
+              </formulaMap>
+            </script>
+            <script type="WhenConditionScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ChangeVariableBrick">
+                  <brickId>33beba37-4c15-4eea-a410-655b1409a1c8</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE_CHANGE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>10</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable reference="../../../../../../object/scriptList/script/brickList/brick[2]/userVariable"/>
+                </brick>
+                <brick type="WriteVariableOnDeviceBrick">
+                  <brickId>b054f042-a80f-41bf-93df-075f9983fc33</brickId>
+                  <commentedOut>false</commentedOut>
+                  <userVariable reference="../../../../../../object/scriptList/script/brickList/brick[2]/userVariable"/>
+                </brick>
+                <brick type="DeleteThisCloneBrick">
+                  <brickId>7ea7e27f-0505-43c2-bdb4-e88475d4a8e3</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>98dc0143-f5f3-4fd5-95ab-8b91a2dcc27c</scriptId>
+              <formulaMap>
+                <formula category="IF_CONDITION">
+                  <additionalChildren/>
+                  <leftChild>
+                    <additionalChildren/>
+                    <type>USER_VARIABLE</type>
+                    <value>Хп астероида</value>
+                  </leftChild>
+                  <rightChild>
+                    <additionalChildren/>
+                    <type>NUMBER</type>
+                    <value>1</value>
+                  </rightChild>
+                  <type>OPERATOR</type>
+                  <value>SMALLER_OR_EQUAL</value>
+                </formula>
+              </formulaMap>
+            </script>
+            <script type="WhenConditionScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetLookBrick">
+                  <brickId>c28bf04b-77ff-4d0b-9d56-913e80e3b395</brickId>
+                  <commentedOut>false</commentedOut>
+                  <look reference="../../../../../lookList/look[2]"/>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>9e69b965-3182-4855-ab78-c9f726ea1100</scriptId>
+              <formulaMap>
+                <formula category="IF_CONDITION">
+                  <additionalChildren/>
+                  <leftChild>
+                    <additionalChildren/>
+                    <type>USER_VARIABLE</type>
+                    <value>Хп астероида</value>
+                  </leftChild>
+                  <rightChild>
+                    <additionalChildren/>
+                    <type>NUMBER</type>
+                    <value>3</value>
+                  </rightChild>
+                  <type>OPERATOR</type>
+                  <value>EQUAL</value>
+                </formula>
+              </formulaMap>
+            </script>
+            <script type="WhenConditionScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetLookBrick">
+                  <brickId>0d7268b5-7ba3-4a9c-957a-8de3130142f8</brickId>
+                  <commentedOut>false</commentedOut>
+                  <look reference="../../../../../lookList/look[3]"/>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>f6684fef-c74c-4c5c-a137-919a2b8b1e0c</scriptId>
+              <formulaMap>
+                <formula category="IF_CONDITION">
+                  <additionalChildren/>
+                  <leftChild>
+                    <additionalChildren/>
+                    <type>USER_VARIABLE</type>
+                    <value>Хп астероида</value>
+                  </leftChild>
+                  <rightChild>
+                    <additionalChildren/>
+                    <type>NUMBER</type>
+                    <value>2</value>
+                  </rightChild>
+                  <type>OPERATOR</type>
+                  <value>EQUAL</value>
+                </formula>
+              </formulaMap>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables>
+            <userVariable reference="../../scriptList/script/brickList/brick[2]/userVariable"/>
+          </userVariables>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="55bdcfde-bea8-4820-aac6-aaa18527b3c8" name="Барель топлива">
+          <lookList>
+            <look fileName="2549.png" lookId="4a57d35a-1c75-4bd8-8f69-dd91082f95b6" name="2549">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetSizeToBrick">
+                  <brickId>fc43e10e-f773-475a-ab72-2751600e6fba</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>35</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="HideBrick">
+                  <brickId>9f8608e0-6c80-4415-9281-d4d9fac35dd2</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="ForeverBrick">
+                  <brickId>be9920bb-38a0-4809-9650-86e9c2d08ac8</brickId>
+                  <commentedOut>false</commentedOut>
+                  <loopBricks>
+                    <brick type="WaitBrick">
+                      <brickId>0077f2e5-42bb-407b-9869-26686fba3457</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="TIME_TO_WAIT_IN_SECONDS">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>10</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                    <brick type="CloneBrick">
+                      <brickId>8ab61fb4-63cb-4e1f-8e4a-9c656216b5fc</brickId>
+                      <commentedOut>false</commentedOut>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>f79cbbb2-6434-4c1d-96bb-17eb0fa55797</scriptId>
+            </script>
+            <script type="WhenClonedScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ShowBrick">
+                  <brickId>9fed5a05-779c-4acc-8f4a-0821c98d014b</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="SetVariableBrick">
+                  <brickId>a95cc358-72ca-41cb-a263-6679d05d4956</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>1</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>4</value>
+                      </rightChild>
+                      <type>FUNCTION</type>
+                      <value>RAND</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable reference="../../../../../../object[4]/scriptList/script[2]/brickList/brick[2]/userVariable"/>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>7bbaee46-d47f-400f-a6b2-54de438d0660</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>4</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="PlaceAtBrick">
+                      <brickId>0824acf7-e883-48fe-adcc-ea096b7333f6</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <rightChild>
+                            <additionalChildren/>
+                            <type>NUMBER</type>
+                            <value>167</value>
+                          </rightChild>
+                          <type>OPERATOR</type>
+                          <value>MINUS</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>70131962-e2d7-4eb8-90b0-979105d68401</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>3</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="PlaceAtBrick">
+                      <brickId>b96e080b-5940-470e-83c3-ff9cb994acfc</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>75c47e51-d3bc-497a-8c66-d8d3930efd5f</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>2</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="PlaceAtBrick">
+                      <brickId>54ae89dd-93e8-4082-9d0d-f47f4ddf0dda</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>150</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>cbe304de-1174-4747-a1c7-74ac2429c956</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>1</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="PlaceAtBrick">
+                      <brickId>dd7b63e5-f2ea-4035-997f-79bacd08c8ec</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>250</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="SetVelocityBrick">
+                  <brickId>d51ceeb5-6e5a-4719-804a-edb0b437f03b</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="PHYSICS_VELOCITY_Y">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>125</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                    <formula category="PHYSICS_VELOCITY_X">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="RepeatBrick">
+                  <brickId>37a91cdd-d694-4a7c-bdb0-99fff1009e55</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIMES_TO_REPEAT">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>100</value>
+                    </formula>
+                  </formulaList>
+                  <loopBricks>
+                    <brick type="TurnLeftSpeedBrick">
+                      <brickId>bc7322ae-f3b0-4b80-9e84-e2398d6d14d2</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="PHYSICS_TURN_LEFT_SPEED">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>15</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                    <brick type="WaitBrick">
+                      <brickId>d577e2d1-9928-44b8-8296-bf72348d98e1</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="TIME_TO_WAIT_IN_SECONDS">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0.1</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </loopBricks>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>ac531caa-0ead-42b7-b166-a7ee7b69c837</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.5</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="DeleteThisCloneBrick">
+                  <brickId>5255b0f6-f59d-468b-bc9f-3ebfd0dfb26b</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>5aa5c031-0a36-497c-bf57-ae26673c062a</scriptId>
+            </script>
+            <script type="WhenConditionScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ChangeVariableBrick">
+                  <brickId>b9a124df-84df-4585-b9af-b855a11c8c06</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE_CHANGE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>50</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable type="UserVariable" serialization="custom">
+                    <userVariable>
+                      <default>
+                        <initialIndex>6</initialIndex>
+                        <deviceValueKey>ab9d51cc-9e90-4285-8264-b4b850fa6e8c</deviceValueKey>
+                        <name>Топливо</name>
+                      </default>
+                    </userVariable>
+                  </userVariable>
+                </brick>
+                <brick type="DeleteThisCloneBrick">
+                  <brickId>84c6ea5c-fb3c-4cde-a29e-314e5e9f5f74</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>68921f1b-21a1-4435-8623-e48a93fedcfb</scriptId>
+              <formulaMap>
+                <formula category="IF_CONDITION">
+                  <additionalChildren/>
+                  <type>COLLISION_FORMULA</type>
+                  <value>Космолет</value>
+                </formula>
+              </formulaMap>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables>
+            <userVariable type="UserVariable" serialization="custom">
+              <userVariable>
+                <default>
+                  <initialIndex>-1</initialIndex>
+                  <deviceValueKey>fc992e72-df18-4311-920e-74f3e4df505d</deviceValueKey>
+                  <name>Хп астероида</name>
+                </default>
+              </userVariable>
+            </userVariable>
+          </userVariables>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="164d298c-0156-4b21-ba0a-598c1089bd4e" name="коробка с патронами">
+          <lookList>
+            <look fileName="3052.png" lookId="0eea8fcd-15b3-4058-a3d9-cc58789203c6" name="3052">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetSizeToBrick">
+                  <brickId>a6e753e1-6af9-4f32-97a7-4ebc3885f5a6</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>7.5</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="HideBrick">
+                  <brickId>c00726b9-d0bf-434c-81dc-9c084e554dd3</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="ForeverBrick">
+                  <brickId>be5a11a3-e2ab-46de-857b-90130fb47dc2</brickId>
+                  <commentedOut>false</commentedOut>
+                  <loopBricks>
+                    <brick type="WaitBrick">
+                      <brickId>4e4a0d38-af74-43b4-811e-44683941e7c2</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="TIME_TO_WAIT_IN_SECONDS">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>7</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                    <brick type="CloneBrick">
+                      <brickId>80ec034e-5986-4b18-b1bc-a9d73f1307ad</brickId>
+                      <commentedOut>false</commentedOut>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>c3d4d14e-0d73-4955-bb1b-a444e1b597e4</scriptId>
+            </script>
+            <script type="WhenClonedScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ShowBrick">
+                  <brickId>7fd85ba1-399a-4cde-903f-2ed580cb3eb2</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="SetVariableBrick">
+                  <brickId>2bab1e23-cffd-47bb-ac05-a34b718f8ec3</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>1</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>4</value>
+                      </rightChild>
+                      <type>FUNCTION</type>
+                      <value>RAND</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable reference="../../../../../../object[4]/scriptList/script[2]/brickList/brick[2]/userVariable"/>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>594ad6b2-bedd-4e8d-8c4f-77797e727f3a</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>3</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="PlaceAtBrick">
+                      <brickId>9de059f9-c9de-4a88-91fd-0ddf815b330e</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <rightChild>
+                            <additionalChildren/>
+                            <type>NUMBER</type>
+                            <value>125</value>
+                          </rightChild>
+                          <type>OPERATOR</type>
+                          <value>MINUS</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>9d2d3e96-d7ed-4a5b-9eca-a20c5e605fc9</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>4</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="PlaceAtBrick">
+                      <brickId>d73a65eb-5564-4a6a-ad20-f30573b01f82</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>22</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>b593089a-3f06-4c3d-b136-a880f4d8f8b5</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>2</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="PlaceAtBrick">
+                      <brickId>e437c17d-c519-452a-9ce9-2f1a79c69e1b</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>188</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="IfThenLogicBeginBrick">
+                  <brickId>552ff395-f5f5-4dcc-b05b-de6d02bd9ad2</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="IF_CONDITION">
+                      <additionalChildren/>
+                      <leftChild>
+                        <additionalChildren/>
+                        <type>USER_VARIABLE</type>
+                        <value>Место спавна</value>
+                      </leftChild>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>1</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>EQUAL</value>
+                    </formula>
+                  </formulaList>
+                  <ifBranchBricks>
+                    <brick type="PlaceAtBrick">
+                      <brickId>1df4ddd8-81e5-485a-97ca-31cdd5e99277</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="Y_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>838</value>
+                        </formula>
+                        <formula category="X_POSITION">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>241</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </ifBranchBricks>
+                </brick>
+                <brick type="SetVelocityBrick">
+                  <brickId>92b20dba-6f3b-48bc-a8e1-4542f9b46da7</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="PHYSICS_VELOCITY_Y">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>125</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                    <formula category="PHYSICS_VELOCITY_X">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="RepeatBrick">
+                  <brickId>b4ff3736-b09b-421f-8b34-cabdafc83c9d</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIMES_TO_REPEAT">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>100</value>
+                    </formula>
+                  </formulaList>
+                  <loopBricks>
+                    <brick type="TurnLeftSpeedBrick">
+                      <brickId>c5bc1ec5-f6ef-47db-81ff-0b8668775abb</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="PHYSICS_TURN_LEFT_SPEED">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>15</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                    <brick type="WaitBrick">
+                      <brickId>39c24051-1b13-4e2b-a794-1b0b56e0764f</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="TIME_TO_WAIT_IN_SECONDS">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0.1</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </loopBricks>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>9fdd9de2-ea7c-4a4e-8e6c-dfd6d7b79c44</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.5</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="DeleteThisCloneBrick">
+                  <brickId>ca9efca1-0b8c-4a5a-80e7-10ecbb8f43ec</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>aa7f57b8-7cd2-46ab-bd65-95babcdaaa76</scriptId>
+            </script>
+            <script type="WhenConditionScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ChangeVariableBrick">
+                  <brickId>5651fe96-7a1c-464c-a2d4-f5e0246ccea0</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE_CHANGE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>15</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable type="UserVariable" serialization="custom">
+                    <userVariable>
+                      <default>
+                        <initialIndex>4</initialIndex>
+                        <deviceValueKey>56a2e11c-10cd-4fad-a134-fd768b313810</deviceValueKey>
+                        <name>Патроны</name>
+                      </default>
+                    </userVariable>
+                  </userVariable>
+                </brick>
+                <brick type="DeleteThisCloneBrick">
+                  <brickId>74f580a1-7288-47d2-bb7e-1a7273a32441</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>014a864b-72ec-4c77-8198-f64562fe073b</scriptId>
+              <formulaMap>
+                <formula category="IF_CONDITION">
+                  <additionalChildren/>
+                  <type>COLLISION_FORMULA</type>
+                  <value>Космолет</value>
+                </formula>
+              </formulaMap>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables>
+            <userVariable type="UserVariable" serialization="custom">
+              <userVariable>
+                <default>
+                  <initialIndex>0</initialIndex>
+                  <deviceValueKey>0e843844-023f-4696-9934-cea0ba2cff5f</deviceValueKey>
+                  <name>Хп астероида</name>
+                </default>
+              </userVariable>
+            </userVariable>
+          </userVariables>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="f213c4ab-fa34-4b0e-bf26-980ca9c994a5" name="Пуля">
+          <lookList>
+            <look fileName="Мой актер или объект_#7.png" lookId="9690d81e-ade6-4d3d-8a1b-7a63ecb171e3" name="Пуля выстрел ульта">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+            <look fileName="Мой актер или объект_#3.png" lookId="60bc4ebc-ce70-4f40-88cd-b5eb6238a578" name="взрыв">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+            <look fileName="Мой актер или объект_#1.png" lookId="4afbd122-78c7-4379-aecc-d034ce1a80ea" name="отскок от барели">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+            <look fileName="Мой актер или объект_#4.png" lookId="5a3fecd0-13f7-4241-b5f4-b8f84bd0c990" name="отскок от ящика">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetSizeToBrick">
+                  <brickId>d93bafc0-bc83-4e68-8882-c8b5cb0a8c2a</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>80</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="HideBrick">
+                  <brickId>36350589-2402-44a8-ac03-7b0c8fe4e3c7</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="ForeverBrick">
+                  <brickId>bb65206c-e093-41f3-875c-5f9518158982</brickId>
+                  <commentedOut>false</commentedOut>
+                  <loopBricks>
+                    <brick type="CloneBrick">
+                      <brickId>93fdeb34-cebf-409d-8450-114932f2cc95</brickId>
+                      <commentedOut>false</commentedOut>
+                    </brick>
+                    <brick type="WaitBrick">
+                      <brickId>f71bb417-4811-49dd-9509-99cd972ee9de</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="TIME_TO_WAIT_IN_SECONDS">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0.7</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>19c86917-aa66-4b95-bcdd-285a8bf83c7f</scriptId>
+            </script>
+            <script type="WhenClonedScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ShowBrick">
+                  <brickId>d4c70965-4bb9-4b82-964e-bd9b7abbe929</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+                <brick type="GoToBrick">
+                  <brickId>e989aff4-01a3-4b11-b64f-fb75b8c8ba99</brickId>
+                  <commentedOut>false</commentedOut>
+                  <destinationSprite type="Sprite" spriteId="54a6e340-e65e-4ef7-99a3-d1ebb8d3f0b4" name="Космолет">
+                    <lookList>
+                      <look fileName="2539.png" lookId="441ca62e-0786-4b6a-b9ae-1cf1fa5addce" name="Скин 1">
+                        <isWebRequest>false</isWebRequest>
+                        <valid>true</valid>
+                      </look>
+                      <look fileName="2539_#0.png" lookId="72050c15-ada6-4744-9e0f-30558dff34fb" name="Скин 1 стрельба">
+                        <isWebRequest>false</isWebRequest>
+                        <valid>true</valid>
+                      </look>
+                      <look fileName="2539_#1.png" lookId="7442d97d-8d95-4c77-8889-c3f6ab71a007" name="Скин 2">
+                        <isWebRequest>false</isWebRequest>
+                        <valid>true</valid>
+                      </look>
+                      <look fileName="2539_#2.png" lookId="b67ed5e9-15ee-434c-85c5-d09eeaf20ecd" name="Скин 2 стрельба">
+                        <isWebRequest>false</isWebRequest>
+                        <valid>true</valid>
+                      </look>
+                    </lookList>
+                    <soundList/>
+                    <scriptList>
+                      <script type="StartScript" posX="0.0" posY="0.0">
+                        <brickList>
+                          <brick type="PlaceAtBrick">
+                            <brickId>d00e2f66-15f8-4c0e-ade6-d55d01cf42e9</brickId>
+                            <commentedOut>false</commentedOut>
+                            <formulaList>
+                              <formula category="Y_POSITION">
+                                <additionalChildren/>
+                                <rightChild>
+                                  <additionalChildren/>
+                                  <type>NUMBER</type>
+                                  <value>350</value>
+                                </rightChild>
+                                <type>OPERATOR</type>
+                                <value>MINUS</value>
+                              </formula>
+                              <formula category="X_POSITION">
+                                <additionalChildren/>
+                                <type>NUMBER</type>
+                                <value>0</value>
+                              </formula>
+                            </formulaList>
+                          </brick>
+                          <brick type="SetSizeToBrick">
+                            <brickId>e6685247-182a-4d9a-b8c4-63d850f168af</brickId>
+                            <commentedOut>false</commentedOut>
+                            <formulaList>
+                              <formula category="SIZE">
+                                <additionalChildren/>
+                                <type>NUMBER</type>
+                                <value>30</value>
+                              </formula>
+                            </formulaList>
+                          </brick>
+                        </brickList>
+                        <commentedOut>false</commentedOut>
+                        <scriptId>61459e72-a531-463d-892d-cde6dfeb7521</scriptId>
+                      </script>
+                      <script type="BroadcastScript" posX="0.0" posY="0.0">
+                        <brickList>
+                          <brick type="ChangeXByNBrick">
+                            <brickId>040aaf12-dc74-44fe-8c30-4c70250a43b1</brickId>
+                            <commentedOut>false</commentedOut>
+                            <formulaList>
+                              <formula category="X_POSITION_CHANGE">
+                                <additionalChildren/>
+                                <rightChild>
+                                  <additionalChildren/>
+                                  <type>NUMBER</type>
+                                  <value>0.2</value>
+                                </rightChild>
+                                <type>OPERATOR</type>
+                                <value>MINUS</value>
+                              </formula>
+                            </formulaList>
+                          </brick>
+                        </brickList>
+                        <commentedOut>false</commentedOut>
+                        <scriptId>fe54d06b-3d07-40e8-b0cc-d4d6b5f7c893</scriptId>
+                        <receivedMessage>влево</receivedMessage>
+                      </script>
+                      <script type="BroadcastScript" posX="0.0" posY="0.0">
+                        <brickList>
+                          <brick type="ChangeXByNBrick">
+                            <brickId>3aee089f-744a-4fd5-af18-4939715bcec1</brickId>
+                            <commentedOut>false</commentedOut>
+                            <formulaList>
+                              <formula category="X_POSITION_CHANGE">
+                                <additionalChildren/>
+                                <type>NUMBER</type>
+                                <value>0.2</value>
+                              </formula>
+                            </formulaList>
+                          </brick>
+                        </brickList>
+                        <commentedOut>false</commentedOut>
+                        <scriptId>ad1d3f85-c22c-49ba-bcf6-7f66617066bf</scriptId>
+                        <receivedMessage>вправо</receivedMessage>
+                      </script>
+                      <script type="StartScript" posX="0.0" posY="0.0">
+                        <brickList>
+                          <brick type="ForeverBrick">
+                            <brickId>e8668821-7991-4042-a524-d8021dc81143</brickId>
+                            <commentedOut>false</commentedOut>
+                            <loopBricks>
+                              <brick type="IfThenLogicBeginBrick">
+                                <brickId>b9f98f1d-d397-4d85-b9ab-2db2ae5eec47</brickId>
+                                <commentedOut>false</commentedOut>
+                                <formulaList>
+                                  <formula category="IF_CONDITION">
+                                    <additionalChildren/>
+                                    <leftChild>
+                                      <additionalChildren/>
+                                      <type>USER_VARIABLE</type>
+                                      <value>Скин</value>
+                                    </leftChild>
+                                    <rightChild>
+                                      <additionalChildren/>
+                                      <type>NUMBER</type>
+                                      <value>0</value>
+                                    </rightChild>
+                                    <type>OPERATOR</type>
+                                    <value>EQUAL</value>
+                                  </formula>
+                                </formulaList>
+                                <ifBranchBricks>
+                                  <brick type="SetLookBrick">
+                                    <brickId>c354449a-caf5-47ee-b1ec-dbfb232712f6</brickId>
+                                    <commentedOut>false</commentedOut>
+                                    <look reference="../../../../../../../../../lookList/look[2]"/>
+                                  </brick>
+                                  <brick type="WaitBrick">
+                                    <brickId>8f9432b8-7abd-452e-8241-1c7e11384458</brickId>
+                                    <commentedOut>false</commentedOut>
+                                    <formulaList>
+                                      <formula category="TIME_TO_WAIT_IN_SECONDS">
+                                        <additionalChildren/>
+                                        <type>NUMBER</type>
+                                        <value>0.1</value>
+                                      </formula>
+                                    </formulaList>
+                                  </brick>
+                                  <brick type="SetLookBrick">
+                                    <brickId>a0021844-d841-4f72-8a46-12de883dd1e6</brickId>
+                                    <commentedOut>false</commentedOut>
+                                    <look reference="../../../../../../../../../lookList/look"/>
+                                  </brick>
+                                  <brick type="WaitBrick">
+                                    <brickId>9fd9ce41-c6a0-479c-8610-bbcb6597d635</brickId>
+                                    <commentedOut>false</commentedOut>
+                                    <formulaList>
+                                      <formula category="TIME_TO_WAIT_IN_SECONDS">
+                                        <additionalChildren/>
+                                        <type>NUMBER</type>
+                                        <value>0.6</value>
+                                      </formula>
+                                    </formulaList>
+                                  </brick>
+                                </ifBranchBricks>
+                              </brick>
+                              <brick type="IfThenLogicBeginBrick">
+                                <brickId>14ae985f-d433-4efb-af05-34c41ccb5841</brickId>
+                                <commentedOut>false</commentedOut>
+                                <formulaList>
+                                  <formula category="IF_CONDITION">
+                                    <additionalChildren/>
+                                    <leftChild>
+                                      <additionalChildren/>
+                                      <type>USER_VARIABLE</type>
+                                      <value>Скин</value>
+                                    </leftChild>
+                                    <rightChild>
+                                      <additionalChildren/>
+                                      <type>NUMBER</type>
+                                      <value>1</value>
+                                    </rightChild>
+                                    <type>OPERATOR</type>
+                                    <value>EQUAL</value>
+                                  </formula>
+                                </formulaList>
+                                <ifBranchBricks>
+                                  <brick type="SetLookBrick">
+                                    <brickId>e731c5d8-626c-45bd-b334-9614b0f31bd0</brickId>
+                                    <commentedOut>false</commentedOut>
+                                    <look reference="../../../../../../../../../lookList/look[4]"/>
+                                  </brick>
+                                  <brick type="WaitBrick">
+                                    <brickId>c1c0ee72-9b74-4670-8bfd-e37cb503cbde</brickId>
+                                    <commentedOut>false</commentedOut>
+                                    <formulaList>
+                                      <formula category="TIME_TO_WAIT_IN_SECONDS">
+                                        <additionalChildren/>
+                                        <type>NUMBER</type>
+                                        <value>0.1</value>
+                                      </formula>
+                                    </formulaList>
+                                  </brick>
+                                  <brick type="SetLookBrick">
+                                    <brickId>7c0b46d4-c6ca-460b-94eb-3891f54405d6</brickId>
+                                    <commentedOut>false</commentedOut>
+                                    <look reference="../../../../../../../../../lookList/look[3]"/>
+                                  </brick>
+                                  <brick type="WaitBrick">
+                                    <brickId>9ba35977-90e1-4ace-b7d8-ac8131023566</brickId>
+                                    <commentedOut>false</commentedOut>
+                                    <formulaList>
+                                      <formula category="TIME_TO_WAIT_IN_SECONDS">
+                                        <additionalChildren/>
+                                        <type>NUMBER</type>
+                                        <value>0.6</value>
+                                      </formula>
+                                    </formulaList>
+                                  </brick>
+                                </ifBranchBricks>
+                              </brick>
+                            </loopBricks>
+                          </brick>
+                        </brickList>
+                        <commentedOut>false</commentedOut>
+                        <scriptId>7121e50e-a133-4881-b560-80e338bb1f15</scriptId>
+                      </script>
+                    </scriptList>
+                    <nfcTagList/>
+                    <userVariables/>
+                    <userLists/>
+                    <userDefinedBrickList/>
+                  </destinationSprite>
+                  <spinnerSelection>82</spinnerSelection>
+                </brick>
+                <brick type="ChangeYByNBrick">
+                  <brickId>f495eff2-795f-4733-b0f1-839d73402ade</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION_CHANGE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>55</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="PointInDirectionBrick">
+                  <brickId>f188c6eb-e082-4108-b186-264c3682b4d8</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="DEGREES">
+                      <additionalChildren/>
+                      <type>SENSOR</type>
+                      <value>LOOK_DIRECTION</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="SetVelocityBrick">
+                  <brickId>1931bfa6-5c96-4129-82cf-c354f0b6d311</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="PHYSICS_VELOCITY_Y">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>300</value>
+                    </formula>
+                    <formula category="PHYSICS_VELOCITY_X">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>53aa5746-b099-492b-8f75-29cd9e81a12d</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>3</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="DeleteThisCloneBrick">
+                  <brickId>04332741-9f49-4a44-b330-abe159a0d034</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>9d7ed604-7675-4469-b5bd-dad09de91053</scriptId>
+            </script>
+            <script type="WhenConditionScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetLookBrick">
+                  <brickId>804b6f69-71d3-4f8a-9a68-46a91d428134</brickId>
+                  <commentedOut>false</commentedOut>
+                  <look reference="../../../../../lookList/look[2]"/>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>12148e67-9a0e-40c5-9eed-1baa9fc90a4c</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.1</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="DeleteThisCloneBrick">
+                  <brickId>7bd33aef-e536-4c19-9097-a8ac4505bcd3</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>4a255530-89e6-4b09-99bb-bd951e67971c</scriptId>
+              <formulaMap>
+                <formula category="IF_CONDITION">
+                  <additionalChildren/>
+                  <type>COLLISION_FORMULA</type>
+                  <value>Астероид</value>
+                </formula>
+              </formulaMap>
+            </script>
+            <script type="WhenConditionScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetLookBrick">
+                  <brickId>4a16328f-fb6b-4505-b2cc-8aefac7eadcb</brickId>
+                  <commentedOut>false</commentedOut>
+                  <look reference="../../../../../lookList/look[3]"/>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>1fd4f25a-e44a-4c7d-821a-239bec65b2cd</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.1</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="DeleteThisCloneBrick">
+                  <brickId>f6378b53-ba90-4495-ad4f-50903659eb74</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>1787ea4e-3c10-43dc-892f-75e3c6e8c4ff</scriptId>
+              <formulaMap>
+                <formula category="IF_CONDITION">
+                  <additionalChildren/>
+                  <type>COLLISION_FORMULA</type>
+                  <value>Барель топлива</value>
+                </formula>
+              </formulaMap>
+            </script>
+            <script type="WhenConditionScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetLookBrick">
+                  <brickId>81ebd456-1f38-4142-9cf2-7f5e6d44c04a</brickId>
+                  <commentedOut>false</commentedOut>
+                  <look reference="../../../../../lookList/look[4]"/>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>e62a2fe5-2386-41c8-bb91-f96d31f022e4</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.1</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="DeleteThisCloneBrick">
+                  <brickId>a0ac320f-36b0-401d-a5f9-e2d784a264f0</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>da3a1edd-cfdc-4c95-bfae-1a6ee7334a11</scriptId>
+              <formulaMap>
+                <formula category="IF_CONDITION">
+                  <additionalChildren/>
+                  <type>COLLISION_FORMULA</type>
+                  <value>коробка с патронами</value>
+                </formula>
+              </formulaMap>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object reference="../object[7]/scriptList/script[2]/brickList/brick[2]/destinationSprite"/>
+        <object type="Sprite" spriteId="e92c7089-6a5a-4eb9-b911-d43702bccc20" name="Счетчик топлива">
+          <lookList>
+            <look fileName="2544.png" lookId="c63eb766-e63a-443c-9345-83146b313bb8" name="2544">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetVariableBrick">
+                  <brickId>08798c7e-9690-487f-b862-8c35ecbef259</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>100</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable reference="../../../../../../object[5]/scriptList/script[3]/brickList/brick/userVariable"/>
+                </brick>
+                <brick type="SetSizeToBrick">
+                  <brickId>2091017c-ef57-4f73-99b4-61c24c2e6af2</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>15</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="PlaceAtBrick">
+                  <brickId>ea14947a-d93e-4cec-bd3a-7576cd8fa1ff</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>475</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>170</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="ShowTextColorSizeAlignmentBrick">
+                  <brickId>bea9b9bf-3c2b-4bdc-87dc-63a2f6b68a4a</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>488</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                    <formula category="COLOR">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>#A3A3A3</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>20</value>
+                    </formula>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>120.0</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable reference="../../../../../../object[5]/scriptList/script[3]/brickList/brick/userVariable"/>
+                  <alignmentSelection>1</alignmentSelection>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>886ce2ed-91e8-4c53-9df5-392004af1f25</scriptId>
+            </script>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ForeverBrick">
+                  <brickId>5acb01c6-cbd3-42d0-bb01-76eb9c685871</brickId>
+                  <commentedOut>false</commentedOut>
+                  <loopBricks>
+                    <brick type="WaitBrick">
+                      <brickId>11df7d21-7355-472c-a689-28d8de8ced26</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="TIME_TO_WAIT_IN_SECONDS">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0.25</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                    <brick type="ChangeVariableBrick">
+                      <brickId>1a93c795-1a44-42bc-b8cb-77cc74b102c1</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="VARIABLE_CHANGE">
+                          <additionalChildren/>
+                          <rightChild>
+                            <additionalChildren/>
+                            <type>NUMBER</type>
+                            <value>1</value>
+                          </rightChild>
+                          <type>OPERATOR</type>
+                          <value>MINUS</value>
+                        </formula>
+                      </formulaList>
+                      <userVariable reference="../../../../../../../../object[5]/scriptList/script[3]/brickList/brick/userVariable"/>
+                    </brick>
+                    <brick type="WriteVariableOnDeviceBrick">
+                      <brickId>e5d9f50a-78b6-470a-bff9-adb1a551748a</brickId>
+                      <commentedOut>false</commentedOut>
+                      <userVariable reference="../../../../../../../../object[5]/scriptList/script[3]/brickList/brick/userVariable"/>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>c25b51ad-030d-4942-965f-338032b4bb67</scriptId>
+            </script>
+            <script type="WhenConditionScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SceneStartBrick">
+                  <brickId>ead874ad-2c20-43e2-bf97-1af98bed772c</brickId>
+                  <commentedOut>false</commentedOut>
+                  <sceneToStart>Меню</sceneToStart>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>1a3e7c42-06a2-4b73-9dfe-0031451fe195</scriptId>
+              <formulaMap>
+                <formula category="IF_CONDITION">
+                  <additionalChildren/>
+                  <leftChild>
+                    <additionalChildren/>
+                    <type>USER_VARIABLE</type>
+                    <value>Топливо</value>
+                  </leftChild>
+                  <rightChild>
+                    <additionalChildren/>
+                    <type>NUMBER</type>
+                    <value>0</value>
+                  </rightChild>
+                  <type>OPERATOR</type>
+                  <value>EQUAL</value>
+                </formula>
+              </formulaMap>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="6c3797a1-9ddf-4445-a2e5-abb45290919e" name="Патроны">
+          <lookList>
+            <look fileName="2550.png" lookId="5bb608f1-9a2a-4ddd-b776-0bf62813eaa3" name="Патроны">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetVariableBrick">
+                  <brickId>c187ba1b-8b82-4ec8-a482-123857855c95</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="VARIABLE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>200</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable reference="../../../../../../object[6]/scriptList/script[3]/brickList/brick/userVariable"/>
+                </brick>
+                <brick type="SetSizeToBrick">
+                  <brickId>d8d4f24e-85f8-403e-8e7f-cd9196432271</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>15</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="PlaceAtBrick">
+                  <brickId>ccde6d8a-df47-46dd-869b-bc3f389f08cc</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>540</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>165</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="ShowTextColorSizeAlignmentBrick">
+                  <brickId>7f9d7a72-d1f3-44af-9d3b-a5d40dcea394</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>555</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                    <formula category="COLOR">
+                      <additionalChildren/>
+                      <type>STRING</type>
+                      <value>#A3A3A3</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>20</value>
+                    </formula>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>120.0</value>
+                    </formula>
+                  </formulaList>
+                  <userVariable reference="../../../../../../object[6]/scriptList/script[3]/brickList/brick/userVariable"/>
+                  <alignmentSelection>1</alignmentSelection>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>795c3074-4a43-4cd7-9a70-9448e2aa9048</scriptId>
+            </script>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ForeverBrick">
+                  <brickId>abe05a65-b429-4b14-bb70-3ab3c9c4a327</brickId>
+                  <commentedOut>false</commentedOut>
+                  <loopBricks>
+                    <brick type="ChangeVariableBrick">
+                      <brickId>f63d035f-4065-40ab-9382-e971d86fbdbc</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="VARIABLE_CHANGE">
+                          <additionalChildren/>
+                          <rightChild>
+                            <additionalChildren/>
+                            <type>NUMBER</type>
+                            <value>1</value>
+                          </rightChild>
+                          <type>OPERATOR</type>
+                          <value>MINUS</value>
+                        </formula>
+                      </formulaList>
+                      <userVariable reference="../../../../../../../../object[6]/scriptList/script[3]/brickList/brick/userVariable"/>
+                    </brick>
+                    <brick type="WriteVariableOnDeviceBrick">
+                      <brickId>bbc83c2e-995e-4495-99c4-ea0b7dcb15f4</brickId>
+                      <commentedOut>false</commentedOut>
+                      <userVariable reference="../../../../../../../../object[6]/scriptList/script[3]/brickList/brick/userVariable"/>
+                    </brick>
+                    <brick type="WaitBrick">
+                      <brickId>510f1531-0a62-472a-b0b8-6abf1b3a033a</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="TIME_TO_WAIT_IN_SECONDS">
+                          <additionalChildren/>
+                          <type>NUMBER</type>
+                          <value>0.7</value>
+                        </formula>
+                      </formulaList>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>cb36dfcf-9269-4a8e-9193-35882fada905</scriptId>
+            </script>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="ForeverBrick">
+                  <brickId>881b509a-4c55-4511-a306-47fb84ddba67</brickId>
+                  <commentedOut>false</commentedOut>
+                  <loopBricks>
+                    <brick type="IfThenLogicBeginBrick">
+                      <brickId>439d45ad-af8a-4c59-b5d6-72deaa1cee5b</brickId>
+                      <commentedOut>false</commentedOut>
+                      <formulaList>
+                        <formula category="IF_CONDITION">
+                          <additionalChildren/>
+                          <leftChild>
+                            <additionalChildren/>
+                            <type>USER_VARIABLE</type>
+                            <value>Патроны</value>
+                          </leftChild>
+                          <rightChild>
+                            <additionalChildren/>
+                            <type>NUMBER</type>
+                            <value>0</value>
+                          </rightChild>
+                          <type>OPERATOR</type>
+                          <value>SMALLER_OR_EQUAL</value>
+                        </formula>
+                      </formulaList>
+                      <ifBranchBricks>
+                        <brick type="SceneStartBrick">
+                          <brickId>3e8a934d-347b-4e31-b281-82005eeb4aea</brickId>
+                          <commentedOut>false</commentedOut>
+                          <sceneToStart>Меню</sceneToStart>
+                        </brick>
+                      </ifBranchBricks>
+                    </brick>
+                  </loopBricks>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>5d82e201-5e39-4cb6-aeb2-eaf48f702d5a</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="3a1793ef-f0bf-494c-9076-272294fdefbc" name="Назад">
+          <lookList>
+            <look fileName="Кнопка_#0.png" lookId="cadb97cb-4a5d-4879-9f0c-ab5c02832e75" name="Кнопка">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SetSizeToBrick">
+                  <brickId>d28fe4b5-743b-4c1d-a798-300fab3f2815</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="SIZE">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>50</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="PlaceAtBrick">
+                  <brickId>91f9696f-2c9f-414b-9c9b-3ccf48776c4b</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>663</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <rightChild>
+                        <additionalChildren/>
+                        <type>NUMBER</type>
+                        <value>231</value>
+                      </rightChild>
+                      <type>OPERATOR</type>
+                      <value>MINUS</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>a674ad8b-ce41-4c25-820d-f0818c2b2f8a</scriptId>
+            </script>
+            <script type="WhenScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="SceneStartBrick">
+                  <brickId>de9be3e7-c46d-40aa-a423-f709968bce64</brickId>
+                  <commentedOut>false</commentedOut>
+                  <sceneToStart>Меню</sceneToStart>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>21e45b68-b0c2-484e-ae5f-3ec1316e58fd</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+        <object type="Sprite" spriteId="6f731a66-15f8-4e0c-899e-dab3c14043bc" name="Антибаг при запуске">
+          <lookList>
+            <look fileName="Мой актер или объект_#2.png" lookId="1081fe58-0181-43bc-8ba4-55c22e937930" name="Антибаг при запуске">
+              <isWebRequest>false</isWebRequest>
+              <valid>true</valid>
+            </look>
+          </lookList>
+          <soundList/>
+          <scriptList>
+            <script type="StartScript" posX="0.0" posY="0.0">
+              <brickList>
+                <brick type="PlaceAtBrick">
+                  <brickId>1103b967-6db4-41ef-81cb-9303b0403e1c</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="Y_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                    <formula category="X_POSITION">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="WaitBrick">
+                  <brickId>4d4c8509-45d8-464f-af5f-5205d213d5b3</brickId>
+                  <commentedOut>false</commentedOut>
+                  <formulaList>
+                    <formula category="TIME_TO_WAIT_IN_SECONDS">
+                      <additionalChildren/>
+                      <type>NUMBER</type>
+                      <value>0.1</value>
+                    </formula>
+                  </formulaList>
+                </brick>
+                <brick type="HideBrick">
+                  <brickId>e922c38e-50d8-4e85-ac6f-9e035cd918b7</brickId>
+                  <commentedOut>false</commentedOut>
+                </brick>
+              </brickList>
+              <commentedOut>false</commentedOut>
+              <scriptId>cc76d230-cced-4a87-b310-e5e76b9f1d79</scriptId>
+            </script>
+          </scriptList>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+      </objectList>
+    </scene>
+    <scene sceneId="23e12487-eb90-4d26-bbb8-00f63abab2ca">
+      <name>Достижения</name>
+      <objectList>
+        <object type="Sprite" spriteId="8c7fb178-d3e2-45de-a841-d00b7689a039" name="Фон">
+          <lookList/>
+          <soundList/>
+          <scriptList/>
+          <nfcTagList/>
+          <userVariables/>
+          <userLists/>
+          <userDefinedBrickList/>
+        </object>
+      </objectList>
+    </scene>
+  </scenes>
+  <programVariableList>
+    <userVariable reference="../../scenes/scene[4]/objectList/object[4]/scriptList/script[2]/brickList/brick[2]/userVariable"/>
+    <userVariable type="UserVariable" serialization="custom">
+      <userVariable>
+        <default>
+          <initialIndex>2</initialIndex>
+          <deviceValueKey>8239ec85-c399-4726-8966-17bfe38a01ac</deviceValueKey>
+          <name>Хп астероида 1</name>
+        </default>
+      </userVariable>
+    </userVariable>
+    <userVariable reference="../../scenes/scene[4]/objectList/object/scriptList/script/brickList/brick[2]/userVariable"/>
+    <userVariable reference="../../scenes/scene[4]/objectList/object[6]/scriptList/script[3]/brickList/brick/userVariable"/>
+    <userVariable reference="../../scenes/scene[3]/objectList/object[5]/scriptList/script[2]/brickList/brick/userVariable"/>
+    <userVariable reference="../../scenes/scene[4]/objectList/object[5]/scriptList/script[3]/brickList/brick/userVariable"/>
+  </programVariableList>
+  <programListOfLists/>
+  <programMultiplayerVariableList/>
+</program>
